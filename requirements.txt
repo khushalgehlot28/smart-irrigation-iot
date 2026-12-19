@@ -1,0 +1,2 @@
+# No third-party dependencies — Python 3.10+ standard library only.
+# Firmware runs on ESP32 MicroPython (machine/dht are on-device modules).
